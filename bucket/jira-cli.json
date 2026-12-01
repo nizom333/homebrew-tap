@@ -1,16 +1,16 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Small CLI for Jira Data Center: issues, search, time tracking, monthly report",
   "homepage": "https://github.com/nizom333/jira-cli",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/nizom333/jira-cli/releases/download/v0.4.0/jira-cli_0.4.0_windows_amd64.zip",
-      "hash": "c5efca98d733d50e35ff374d8556f74098cc18649991d3f5f7e96de79343cf95"
+      "url": "https://github.com/nizom333/jira-cli/releases/download/v0.5.0/jira-cli_0.5.0_windows_amd64.zip",
+      "hash": "5bb439cd7dd994b8ef768cbf823e4ef9942d37cc017aefe43a4c2405fdbb1f20"
     },
     "arm64": {
-      "url": "https://github.com/nizom333/jira-cli/releases/download/v0.4.0/jira-cli_0.4.0_windows_arm64.zip",
-      "hash": "542b96468b9b7ef04da1165f46c8023c69a00790941e4e0d5fce93fc62fbccf8"
+      "url": "https://github.com/nizom333/jira-cli/releases/download/v0.5.0/jira-cli_0.5.0_windows_arm64.zip",
+      "hash": "042db0b74b3ef900fa4be6d3a053596be050601be132abdce32b1a4d415a2d70"
     }
   },
   "bin": "jira.exe",
