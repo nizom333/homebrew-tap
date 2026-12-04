@@ -1,19 +1,19 @@
 {
-    "version": "0.3.0",
+    "version": "0.4.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nizom333/bdv/releases/download/v0.3.0/bdv_0.3.0_windows_amd64.zip",
+            "url": "https://github.com/nizom333/bdv/releases/download/v0.4.0/bdv_0.4.0_windows_amd64.zip",
             "bin": [
                 "bdv.exe"
             ],
-            "hash": "895e9928ab4f71b831d87e107a6e9b50c04c1a6181c147aeb95968737813effc"
+            "hash": "54fbb8939c0fd49e4adfd7d9f2553b96a794f70fb903a5ab47c9abe9d89157c7"
         },
         "arm64": {
-            "url": "https://github.com/nizom333/bdv/releases/download/v0.3.0/bdv_0.3.0_windows_arm64.zip",
+            "url": "https://github.com/nizom333/bdv/releases/download/v0.4.0/bdv_0.4.0_windows_arm64.zip",
             "bin": [
                 "bdv.exe"
             ],
-            "hash": "ff23d735ccde3f93165400a7aea30f8dd1644bf3f8ae89543f08f5c959ae047d"
+            "hash": "87b662412827cfce326e12bd94eb6753a47b683cdb77fe3e9f54a34dbf020a70"
         }
     },
     "homepage": "https://github.com/nizom333/bdv",
